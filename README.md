@@ -30,7 +30,7 @@ This tool fixes both with one small state file and eight commands.
 It's one file, stdlib only (Python 3.8+):
 
 ```bash
-curl -O https://raw.githubusercontent.com/OWNER/review-queue/main/review_queue.py
+curl -O https://raw.githubusercontent.com/FeeChain/review-queue/main/review_queue.py
 chmod +x review_queue.py
 ```
 
